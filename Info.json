@@ -1,0 +1,2 @@
+{
+  "Dependencies": null,"Name":"全新灵石交易所","DisplayName":"建筑商会（灵石交易处）","GameVersion":1.24,"Version":1.4,"Desc":"[作者]\r\n    终于笑醒\r\n[简介]\r\n这是一个让你能用灵石交易建筑物资的mod，让建筑党能轻松度过初期建筑物资短缺问题。\n火铜矿，寒晶矿，玉石，灵木，金丝木等等一些建筑用的材料，为了体验更多的游戏乐趣暂时只提供这些，更高级的物品太影响游戏体验了。\n\n特别感谢青花鱼，代码参考了青花鱼的灵石交易处MOD。","Author":"终于笑醒","UIPackage":null,"ID":"2861148683","Flag":1149701387,"Tags":["Elixir","Item","Equipment","Building","Function","Usability","ExcludeRealmsHeaven"],"IncreasedDesc":"1.3 修复了建筑偏移问题。\n1.4 修复无法兑换物品的BUG","IsInsideCreat":false,"Previews":[],"ParentModInfo":null}
